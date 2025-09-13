@@ -1,0 +1,89 @@
+/* Root container */
+#root {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 3rem 1.5rem;
+  text-align: center;
+  font-family: "Segoe UI", Roboto, sans-serif;
+  background: linear-gradient(135deg, #f9fafb, #eef1f6);
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+}
+
+/* Logo */
+.logo {
+  height: 7em;
+  padding: 1em;
+  transition: transform 0.4s ease, filter 0.4s ease;
+  cursor: pointer;
+  border-radius: 50%;
+}
+.logo:hover {
+  transform: scale(1.15) rotate(-6deg);
+  filter: drop-shadow(0px 6px 15px rgba(100,108,255,0.6));
+}
+.logo.react:hover {
+  filter: drop-shadow(0px 6px 15px rgba(97,218,251,0.7));
+}
+
+/* Spin + bounce effect */
+@keyframes float-spin {
+  0% { transform: rotate(0deg) translateY(0); }
+  50% { transform: rotate(180deg) translateY(-8px); }
+  100% { transform: rotate(360deg) translateY(0); }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: float-spin 15s infinite linear;
+  }
+}
+
+/* Card */
+.card {
+  padding: 2.5em;
+  margin: 1.5em auto;
+  border-radius: 14px;
+  background: #ffffff;
+  box-shadow: 0 3px 15px rgba(0,0,0,0.12);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+.card:hover {
+  transform: translateY(-6px) scale(1.02);
+  box-shadow: 0 8px 22px rgba(0,0,0,0.18);
+}
+
+/* Documentation text */
+.read-the-docs {
+  color: #444;
+  font-style: italic;
+  font-size: 0.95rem;
+  letter-spacing: 0.6px;
+  transition: color 0.3s ease;
+}
+.read-the-docs:hover {
+  color: #222;
+}
+
+.app-container {
+  max-width: 480px;
+  margin: 50px auto; /* centers horizontally and gives top spacing */
+  background: linear-gradient(145deg, #1e293b, #0f172a);
+  padding: 2rem;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  animation: fadeIn 0.8s ease-in-out;
+}
+
+.app-title {
+  text-align: center;
+  margin-bottom: 2rem;
+  font-size: 2.3rem;
+  font-weight: 700;
+  color: #3b82f6;
+  text-shadow: 0 2px 5px rgba(0,0,0,0.3);
+}
+
